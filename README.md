@@ -1,3 +1,23 @@
+# CosmosLab 宇宙沙盒
+
+创建天体、修改初始速度并加快时间，让引力积分计算轨道与碰撞。可自由飞行探索，也可从预设实验开始。
+
+[打开在线演示](https://johnhuasheng.github.io/project-gallery/play/cosmoslab/) · [手机与电脑浏览](https://johnhuasheng.github.io/project-gallery/cosmoslab/) · [作品目录](https://johnhuasheng.github.io/project-gallery/)
+
+## 从这里开始
+
+- [模拟源码](https://github.com/johnhuasheng/cosmoslab/tree/main/src)
+- [资源说明](https://github.com/johnhuasheng/cosmoslab/blob/main/CREDITS.md)
+- [系统设计](https://github.com/johnhuasheng/cosmoslab/blob/main/ARCHITECTURE.md)
+
+手机可查看项目介绍。在线操作建议使用电脑，部分交互依赖键盘、鼠标或 WebGL。
+
+[MIT 许可](./LICENSE) · MIT 仅适用于 johnhuasheng 有权许可的原创程序代码。第三方代码、教程与示例、课程文档、数据、模型、硬件设计、字体和影音图片均保留各自权利及原许可。
+
+---
+
+## 原项目文档
+
 # CosmosLab 宇宙沙盒实验室
 
 三维宇宙沙盒模拟器。行星、卫星、碎片的运动全部由引力实时积分得到，没有预设的公转动画。可以自由飞行、创造和修改天体、控制时间、重现碰撞，并运行 20 个实验。
